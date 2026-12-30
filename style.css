@@ -1,0 +1,414 @@
+
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fc;
+    color: #202434;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 235px;
+    background: white;
+    padding: 25px;
+    border-right: 1px solid #ddd;
+    position: fixed;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    color: #2854dc;
+    margin-bottom: 5px;
+}
+
+.sidebar p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 16px;
+    background: #f1f3f8;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #dce5ff;
+}
+
+.new-btn {
+    width: 100%;
+    background: #2854ed;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.new-btn:hover {
+    background: #173bc2;
+}
+
+nav button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: white;
+    margin-bottom: 10px;
+}
+
+.dark-btn {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+}
+
+/* Main Section */
+.main {
+    margin-left: 235px;
+    padding: 25px;
+    width: calc(100% - 235px);
+}
+
+.topbar input {
+    width: 390px;
+    max-width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.main h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Dashboard Cards */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e2e5ec;
+    border-radius: 18px;
+    box-shadow: 0 3px 10px #00000008;
+}
+
+.card p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 29px;
+}
+
+.progress-bg {
+    background: #e5e7eb;
+    height: 6px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+#progressBar {
+    background: #2854ed;
+    height: 6px;
+    width: 0%;
+    border-radius: 10px;
+}
+
+/* Add Task Form */
+.form-box {
+    display: none;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.form-box h2 {
+    margin-bottom: 15px;
+}
+
+.form-box input,
+.form-box select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.form-box label {
+    font-size: 14px;
+}
+
+.save-btn {
+    background: #2854ed;
+    color: white;
+    margin-top: 10px;
+}
+
+.cancel-btn {
+    background: #ddd;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.filters button {
+    margin: 3px;
+}
+
+/* Task and Insights */
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 18px;
+}
+
+.task-section,
+.insights {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #e2e5ec;
+}
+
+.task-section > p {
+    color: #777;
+    margin: 8px 0 15px;
+}
+
+.task {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.task-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.task-info small {
+    color: #777;
+}
+
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.task-actions button {
+    padding: 8px;
+    font-size: 12px;
+}
+
+.done {
+    background: #2854ed;
+    color: white;
+}
+
+.edit {
+    background: #edf0ff;
+}
+
+.delete {
+    background: #ffe6e6;
+    color: #d33;
+}
+
+.priority {
+    font-size: 12px;
+    padding: 5px 9px;
+    border-radius: 10px;
+}
+
+.High {
+    background: #ffe1e1;
+    color: #d22;
+}
+
+.Medium {
+    background: #fff0ce;
+    color: #a66a00;
+}
+
+.Low {
+    background: #dcfce7;
+    color: #16803d;
+}
+
+.completed-task h3 {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Quick Insights */
+.insights h2 {
+    margin-bottom: 15px;
+}
+
+.insight-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.saved {
+    color: #777;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.footer {
+    text-align: center;
+    color: #777;
+    margin: 30px 0 10px;
+}
+
+/* Dark Mode */
+body.dark {
+    background: #171c2b;
+    color: white;
+}
+
+body.dark .sidebar,
+body.dark .card,
+body.dark .task-section,
+body.dark .insights,
+body.dark .form-box,
+body.dark .task {
+    background: #252d40;
+    color: white;
+    border-color: #414b60;
+}
+
+body.dark nav button {
+    background: #252d40;
+    color: white;
+}
+
+body.dark input,
+body.dark select {
+    background: #30394d;
+    color: white;
+    border-color: #555;
+}
+
+body.dark .filters button {
+    background: #30394d;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 15px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    nav button {
+        width: auto;
+    }
+
+    .dark-btn {
+        position: static;
+    }
+
+    .container {
+        display: block;
+    }
+
+    .main {
+        width: 100%;
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .main h1 {
+        font-size: 28px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .filters {
+        display: block;
+    }
+
+    .task {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

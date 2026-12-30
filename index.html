@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>TaskFlow Pro</h2>
+        <p>Smart Productivity Hub</p>
+
+        <button class="new-btn" onclick="showForm()">
+            + New Task
+        </button>
+
+        <nav>
+            <button onclick="setPage('dashboard')">Dashboard</button>
+            <button onclick="setPage('all')">Tasks</button>
+            <button onclick="setCategory('All')">Categories</button>
+            <button onclick="setPage('completed')">Completed</button>
+        </nav>
+
+        <button class="dark-btn" onclick="toggleDark()">
+            🌙 Dark Mode
+        </button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Search Bar -->
+        <div class="topbar">
+            <input type="text" id="search"
+                placeholder="🔎 Search tasks, categories..."
+                oninput="displayTasks()">
+        </div>
+
+        <h1>Manage your day like a pro.</h1>
+        <p class="subtitle">
+            Track work and personal tasks, and keep your progress moving.
+        </p>
+
+        <!-- Dashboard Cards -->
+        <section class="stats">
+
+            <div class="card">
+                <p>Total Tasks</p>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Completed</p>
+                <h2 id="completed">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Pending</p>
+                <h2 id="pending">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Progress</p>
+                <h2 id="progress">0%</h2>
+                <div class="progress-bg">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Add Task Form -->
+        <section class="form-box" id="taskForm">
+            <h2 id="formTitle">Add New Task</h2>
+
+            <input type="text" id="taskTitle"
+                placeholder="Enter task title">
+
+            <input type="text" id="taskNote"
+                placeholder="Enter task description">
+
+            <label>Due Date</label>
+            <input type="date" id="taskDate">
+
+            <label>Priority</label>
+            <select id="taskPriority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <label>Category</label>
+            <select id="taskCategory">
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+            </select>
+
+            <button class="save-btn" onclick="saveTask()">
+                Save Task
+            </button>
+
+            <button class="cancel-btn" onclick="hideForm()">
+                Cancel
+            </button>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters">
+            <div>
+                <button onclick="setPage('all')">All</button>
+                <button onclick="setPage('pending')">Pending</button>
+                <button onclick="setPage('completed')">Completed</button>
+            </div>
+
+            <div>
+                <button onclick="setCategory('All')">All Categories</button>
+                <button onclick="setCategory('Work')">Work</button>
+                <button onclick="setCategory('Personal')">Personal</button>
+            </div>
+        </section>
+
+        <!-- Task and Insights -->
+        <section class="content">
+
+            <div class="task-section">
+                <h2>Your Tasks</h2>
+                <p>Manage your daily activities.</p>
+
+                <div id="taskList"></div>
+            </div>
+
+            <div class="insights">
+                <h2>Quick Insights</h2>
+
+                <div class="insight-row">
+                    <span>Work Tasks</span>
+                    <b id="workCount">0</b>
+                </div>
+
+                <div class="insight-row">
+                    <span>Personal Tasks</span>
+                    <b id="personalCount">0</b>
+                </div>
+
+                <div class="insight-row">
+                    <span>Done Today</span>
+                    <b id="doneToday">0</b>
+                </div>
+
+                <p class="saved">
+                    Everything is saved automatically using LocalStorage.
+                </p>
+            </div>
+
+        </section>
+
+        <p class="footer">
+            TaskFlow Pro – Stay Organized, Stay Productive.
+        </p>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
