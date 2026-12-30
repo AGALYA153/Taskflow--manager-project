@@ -60,7 +60,8 @@ and manage activities using categories and filters.
 
 ## Project Screenshot
 
-![TaskFlow Pro Dashboard](screenshots/taskflow-dashboard.png)
+<img width="1860" height="945" alt="image" src="https://github.com/user-attachments/assets/514573f2-36c4-4a7b-a4db-d3f8659bce19" />
+
 
 ### Clone the Repository
 
