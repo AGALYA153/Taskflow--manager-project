@@ -58,6 +58,10 @@ and manage activities using categories and filters.
     web browser.
 5.  Add and manage tasks using the dashboard.
 
+## Project Screenshot
+
+![TaskFlow Pro Dashboard](screenshots/taskflow-dashboard.png)
+
 ### Clone the Repository
 
 ``` bash
