@@ -10,7 +10,7 @@ and manage activities using categories and filters.
 ## Live Demo
 
 -   **Netlify:** https://agalya-taskflow-project.netlify.app
--   **Vercel:** https://agalya-taskflow.vercel.app
+-   **vercel** https://agalya-taskflow-project.vercel.app
 
 ## GitHub Repository
 
