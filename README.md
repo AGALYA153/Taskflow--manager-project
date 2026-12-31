@@ -102,6 +102,4 @@ devices.
 -   **College:** KG College of Arts and Science
 -   **Register Number:** 25BCS201
 
-------------------------------------------------------------------------
 
-⭐ Thank you for visiting this project repository!
